@@ -3,7 +3,7 @@
 # Script to push to GitHub with token authentication
 # Usage: ./push_with_token.sh YOUR_TOKEN
 
-cd "/Users/ayushsingh/Desktop/Trybs page 1 "
+cd "/Users/ayushsingh/Desktop/tryb-2026"
 
 if [ -z "$1" ]; then
     echo "❌ Error: Please provide your Personal Access Token"
